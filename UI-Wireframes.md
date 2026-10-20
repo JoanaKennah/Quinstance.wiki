@@ -30,8 +30,8 @@ Due to WCAG standards, the colours we initially wanted to use would violate WCAG
 
 ## Feedback Changes
 Following Amy's advice from our Product Meetings and feedback from our UX Testing, these changes were made during various stages of development:
-* Added a gradient to the Welcome page for a more lively introduction to our system/project rather than a bland white background. [[Meeting Notes]](https://github.com/JoanaKennah/Group-Project/wiki/Meeting-Notes#meeting-85-product-owner-meeting-2)
-* Added an eye icon to allow users to uncensor their passwords before submission in Log In page [[Summary of Pilot Study #1]](https://github.com/JoanaKennah/Group-Project/wiki/Human-Integration-Testing-%28Pilot-Studies%29/_edit#sign-up-page)
+* Added a gradient to the Welcome page for a more lively introduction to our system/project rather than a bland white background.
+* Added an eye icon to allow users to uncensor their passwords before submission in Log In page
 
 ## Final Result
 <img width="1328" height="747" alt="image" src="https://github.com/user-attachments/assets/8f3744c1-2b19-46a1-8ed8-f23f58ce5d89" />
@@ -166,7 +166,7 @@ Throughout development, minigames stayed looking very similar to their wireframe
 * Added 'Quit' button in top left corner for Clients
 * For each minigame, most text is the 
 * Removed numbers next to Usernames in Maths minigame due to it taking up too much space with lots of players
-* Added descriptions for each minigame based off of feedback from Amy [[Meeting 10]](https://github.com/JoanaKennah/Group-Project/wiki/Meeting-Notes#meeting-10-product-owner-meeting-3-and-general-meeting)
+* Added descriptions for each minigame based off of feedback from Amy
 * Changed how Ghost players were designed -> ghost players now do not gain points when they are ghosts BUT can be revived if they get a question right.
 
 ## Examples of Changes
