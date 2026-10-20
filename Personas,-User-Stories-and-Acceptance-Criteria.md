@@ -62,7 +62,7 @@ We removed long distance friends and fun games for university students (although
 ## Goals and Successes:
 * Able to learn all the information needed quickly
 * Engaging enough so they don't get too bored and stop learning
-* Upload pre-made questions so the time it takes to create questions for a quiz is minimal [[Suggestion from Amy]](https://github.com/JoanaKennah/Group-Project/wiki/Meeting-Notes#meeting-3-product-owner-meeting-1)
+* Upload pre-made questions so the time it takes to create questions for a quiz is minimal
 
 ## Constraints and Non-Goals:
 * Need quizzes to have categories for their different subjects
@@ -72,7 +72,7 @@ We removed long distance friends and fun games for university students (although
 ## User Stories:
 * As a student, I can have a way to separate my quizzes via their subjects, so that I can stay organised when revising
 * As a student, I can play my quizzes with my friends (and vice versa), so that I and my friends can help each other in study sessions
-* As a student, I can easily set up my quizzes, add pre-made questions [[Suggestion from Amy]](https://github.com/JoanaKennah/Group-Project/wiki/Meeting-Notes#meeting-3-product-owner-meeting-1) and edit them if need be, so that I don't waste time navigating the website or waste time understanding how to use the quizzes.
+* As a student, I can easily set up my quizzes, add pre-made questions and edit them if need be, so that I don't waste time navigating the website or waste time understanding how to use the quizzes.
 * As a student, I can filter through quizzes I've created by Category, so that I don't have to waste time looking for a specific type of quiz
 
 ## Acceptance Criteria:
@@ -107,7 +107,7 @@ We removed long distance friends and fun games for university students (although
 
 ## User Stories:
 * As a babysitter, I can separate the quizzes into age groups, so that I can use one website for all the children I babysit rather than use multiple websites for multiple families
-* As a babysitter, I can set up accounts for the really young children, so that they don't have that hassle or get bored during the set up [[Suggestion by Amy]](https://github.com/JoanaKennah/Group-Project/wiki/Meeting-Notes#meeting-85-product-owner-meeting-2)
+* As a babysitter, I can set up accounts for the really young children, so that they don't have that hassle or get bored during the set up
 * As a babysitter, I can choose which games I want to include in my quiz, so that I can filter out the games that may be too difficult
 
 ## Acceptance Criteria:
