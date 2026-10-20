@@ -1,4 +1,4 @@
-**[Note: This section mentions WCAG. To see what we used to ensure WCAG Success Criteria was met, see [Other Testing (WCAG and Playwright)](https://github.com/JoanaKennah/Group-Project/wiki/Other-Testing)**
+**Note: This section mentions WCAG. To see what we used to ensure WCAG Success Criteria was met, see Other Testing (WCAG and Playwright)**
 
 # Sprint #1: A user can log in/sign up
 ## PDF showing these Wireframe designs: [Wireframes for Sprint #1](https://github.com/user-attachments/files/27497533/Wireframes.for.Sprint.1.pdf)
